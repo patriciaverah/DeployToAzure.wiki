@@ -13,4 +13,4 @@ As database, this page is using MLab ([Link to Mlab](https://mlab.com/welcome/))
 Once the user enters the web page, he/she sees a welcome message and the link to the GitHub repository. <br>
 In this page, the user can se the default footer of all the web page and the upper menu with the web logo and its different sections. 
 
-
+[[https://github.com/patriciaverah/DeployToAzure/blob/master/public/images/home-page.PNG|alt=home-page]]
