@@ -1,7 +1,7 @@
 <b> -- Studies and jobs page -- </b> <br>
 
 In this page the user access to a list where all the studies and jobs saved in the database are shown. <br>
-The data is displayed using GET method through the REST API. The code can be seen within the folder __app_api__. 
+The data is displayed using GET method through the REST API. The code can be seen within the folder called __app_api__ and also in the __app_server__ one. 
 
 In this page the user can still see the upper navigation menu and the defaul footer.
 
